@@ -1,0 +1,9 @@
+// Cloudflare settings: serves this folder as the website.
+{
+  "name": "kent-lehnhof",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": ".",
+    "not_found_handling": "404-page"
+  }
+}
