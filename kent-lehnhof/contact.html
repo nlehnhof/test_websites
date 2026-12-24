@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Kent Lehnhof</title>
+  <meta name="description" content="Send a message to author and Shakespeare scholar Kent Lehnhof.">
+  <!-- Remove the next line at launch so search engines can list the site. -->
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#f9f3f3">
+  <link rel="preload" href="assets/alegreya-sans-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <a class="name" href="index.html">Kent Lehnhof</a>
+    <nav aria-label="Main">
+      <a href="library.html">Library</a>
+      <a href="about.html">About</a>
+      <a href="visits.html">Visits</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+    <a class="button" href="https://www.bloomsbury.com/us/understanding-shakespeares-plays-9781350543256/">Buy the book</a>
+  </header>
+
+  <main id="main">
+    <div class="page form-page">
+      <div>
+        <h1>Contact Kent</h1>
+        <p>Questions about the books, Shakespeare or anything else are welcome.</p>
+        <p>Hoping to host a talk? <a href="visits.html">Request a visit</a> instead.</p>
+      </div>
+      <form id="contact" data-sent="Your message was sent.">
+        <div class="field">
+          <label for="name">Your name</label>
+          <input type="text" id="name" name="name" required autocomplete="name" aria-describedby="name-error">
+          <p class="error" id="name-error"></p>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required autocomplete="email" aria-describedby="email-error">
+          <p class="error" id="email-error"></p>
+        </div>
+        <div class="field wide">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" required aria-describedby="message-error"></textarea>
+          <p class="error" id="message-error"></p>
+        </div>
+        <div class="trap" aria-hidden="true"><label>Leave this empty <input name="website" tabindex="-1" autocomplete="off"></label></div>
+        <div class="wide"><button class="button" type="submit">Send message</button></div>
+        <p class="status wide" role="status"></p>
+        <noscript><p class="status wide">This form needs JavaScript turned on.</p></noscript>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    <p><em>Understanding Shakespeare’s Plays</em> is out now.</p>
+    <a class="button" href="https://www.bloomsbury.com/us/understanding-shakespeares-plays-9781350543256/">Buy the book</a>
+  </footer>
+  <script src="site.js"></script>
+</body>
+</html>

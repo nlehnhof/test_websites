@@ -1,0 +1,9 @@
+# Kent Lehnhof
+
+Author and Professor of English at Chapman University. Specialist in Shakespeare.
+
+- Newest book: Understanding Shakespeare's Plays: A Candid Companion to all the Drama (The Arden Shakespeare, November 2026, ISBN 9781350543256). https://www.bloomsbury.com/us/understanding-shakespeares-plays-9781350543256/
+- library.html: all books
+- about.html: biography, honors, interviews
+- visits.html: request a talk or visit
+- contact.html: send a message
