@@ -49,17 +49,23 @@ a:hover { color: var(--teal); text-decoration-thickness: 2px; }
 .hero img { width: auto; height: clamp(15rem, 100dvh - 33rem, 36rem); margin: 1.75rem auto 2rem; }
 .new-cover { box-shadow: 0 1.25rem 2.5rem -0.75rem rgb(35 65 79 / 0.35); }
 
-.quote { width: min(64rem, 100% - 3rem); margin: 0 auto; padding: 2rem 0 2.1rem; border-top: 1px solid var(--line); text-align: center; }
+.quote { width: min(64rem, 100% - 3rem); margin: 0 auto; padding: 2rem 0 2.1rem; border: solid var(--line); border-width: 1px 0; text-align: center; }
 .quote blockquote { font-size: clamp(1.65rem, 3.3vw, 2.3rem); font-style: italic; line-height: 1.3; text-wrap: balance; }
 .quote figcaption { margin-top: 0.4rem; color: var(--soft); font-size: 1.15rem; text-wrap: balance; }
 
+.about-kent { display: grid; grid-template-columns: 7rem 1fr; gap: 2.25rem; align-items: center; max-width: 44rem; margin: 0 auto; padding: 5rem 1.5rem; }
+.about-kent img { width: 7rem; border-radius: 50%; }
+.about-kent h2 { margin-bottom: 0.4rem; }
+
+.more-books, .visits { padding: 0 1.5rem 5.5rem; text-align: center; }
+.covers { display: flex; justify-content: center; gap: 2.25rem; width: fit-content; margin: 1.75rem auto 1.5rem; }
+.covers img { width: auto; height: 14rem; }
+.visits p { margin-top: 0.7rem; }
+
 .pair { display: grid; grid-template-columns: 1fr 1fr; width: min(64rem, 100% - 3rem); margin: 0 auto; border-top: 1px solid var(--line); }
 .pair section { padding: 4.5rem 4rem 5rem 0; }
-.pair section + section { padding: 4.5rem 0 5rem 4rem; border-left: 1px solid var(--line); }
+.pair section + section { padding: 4.5rem 0 5rem 4rem; }
 .pair h2 { margin-bottom: 0.9rem; }
-.pair-home { grid-template-columns: 1.45fr 1fr; }
-.about-kent { display: grid; grid-template-columns: 10rem 1fr; gap: 2.5rem; align-items: start; }
-.about-kent img { border-radius: 50%; }
 .pair p:last-child:has(a:only-child) { margin-top: 1.4rem; }
 
 /* Inner pages */
@@ -106,10 +112,6 @@ footer { width: min(64rem, 100% - 3rem); margin: auto auto 0; padding: 2rem 0 2.
 @media (min-width: 701px) {
   .quote blockquote { white-space: nowrap; }
 }
-@media (max-width: 960px) {
-  .about-kent { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
-  .about-kent img { width: 9rem; }
-}
 @media (max-width: 700px) {
   .top { padding: 1.4rem 1.25rem 1rem; text-align: center; }
   .name { position: static; transform: none; }
@@ -119,7 +121,12 @@ footer { width: min(64rem, 100% - 3rem); margin: auto auto 0; padding: 2rem 0 2.
   .hero img { height: clamp(18rem, 48vh, 26rem); }
   .quote { padding: 2.5rem 0; }
   .pair { grid-template-columns: minmax(0, 1fr); }
-  .pair section, .pair section + section { padding: 3rem 0; border-left: 0; }
+  .about-kent { grid-template-columns: 5rem 1fr; gap: 1.25rem; align-items: start; padding: 3.5rem 1.5rem; }
+  .about-kent img { width: 5rem; }
+  .more-books, .visits { padding-bottom: 4rem; }
+  .covers { gap: 1rem; }
+  .covers img { height: clamp(7rem, 38vw, 12rem); }
+  .pair section, .pair section + section { padding: 3rem 0; }
   .pair section + section { border-top: 1px solid var(--line); }
   .page { padding: 1.75rem 1.5rem 4rem; }
   .books li { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }

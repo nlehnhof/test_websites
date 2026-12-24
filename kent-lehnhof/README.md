@@ -7,6 +7,8 @@ Plain HTML, CSS and one small script. No build step: edit a page and upload it.
 - `site.js`: form checks and `FORM_ENDPOINT`
 - `assets/`: covers, photo, fonts
 
+After editing `style.css` or `site.js`, change the `?v=` code after its name in every page so visitors get the new version.
+
 ## Before launch
 
 1. Swap `assets/kent-lehnhof.jpg` for the final photo.
