@@ -7,3 +7,4 @@ Author and Professor of English at Chapman University. Specialist in Shakespeare
 - about.html: biography, honors, interviews
 - visits.html: request a talk or visit
 - contact.html: send a message
+- privacy.html, terms.html, accessibility.html: policies
