@@ -97,7 +97,7 @@ details ul { columns: 2; column-gap: 2rem; margin-top: 0.8rem; padding: 0; list-
 
 .fees { max-width: 36rem; margin: 3.25rem auto 0; padding: 2.75rem 0 2.5rem; border: solid var(--line); border-width: 1px 0; }
 .fees h2, .fees > p { text-align: center; }
-.fees > p { margin-top: 0.4rem; color: var(--soft); font-size: 1.15rem; }
+.fees > p { margin-top: 0.4rem; text-wrap: balance; color: var(--soft); font-size: 1.15rem; }
 .fees dl { margin: 2rem 0; }
 .fees dl div { display: grid; grid-template-columns: 11rem 1fr; gap: 0.2rem 2rem; }
 .fees dl div + div { margin-top: 1.4rem; }
