@@ -15,6 +15,8 @@ for (const form of document.querySelectorAll("form")) {
   const button = form.querySelector("button");
   const fields = [...form.querySelectorAll("input:not([name=website]), textarea")];
 
+  if (!FORM_ENDPOINT) status.textContent = "This form isn’t connected yet, so it can’t send messages.";
+
   const date = form.querySelector("[type=date]");
   if (date) {
     const now = new Date();
@@ -44,7 +46,7 @@ for (const form of document.querySelectorAll("form")) {
     if (form.elements.website.value) return; // Hidden field: only spam bots fill it in.
 
     if (!FORM_ENDPOINT) {
-      status.textContent = "Nothing was sent. This is a test site and the form isn’t connected yet.";
+      status.textContent = "Nothing was sent. This form isn’t connected yet.";
       return;
     }
 

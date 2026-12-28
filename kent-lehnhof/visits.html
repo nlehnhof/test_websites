@@ -7,19 +7,20 @@
   <meta name="description" content="Request a visit or talk from Shakespeare scholar and author Kent Lehnhof.">
   <!-- Remove the next line at launch so search engines can list the site. -->
   <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://kentlehnhof.com/visits">
   <meta name="theme-color" content="#f9f3f3">
   <link rel="preload" href="assets/eb-garamond-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=0dcec04a">
+  <link rel="stylesheet" href="style.css?v=81b5a984">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="top">
-    <a class="name" href="index.html">Kent Lehnhof</a>
+    <a class="name" href="./">Kent Lehnhof</a>
     <nav aria-label="Main">
-      <a href="library.html">Library</a>
-      <a href="about.html">About</a>
-      <a href="visits.html" aria-current="page">Visits</a>
-      <a href="contact.html">Contact</a>
+      <a href="library">Library</a>
+      <a href="about">About</a>
+      <a href="visits" aria-current="page">Visits</a>
+      <a href="contact">Contact</a>
     </nav>
   </header>
 
@@ -27,20 +28,39 @@
     <div class="page">
       <h1>Request a visit</h1>
       <p class="intro">Invite Kent to speak with your class, library, theater or book group. Your date is booked once he confirms it by email.</p>
+      <section class="fees">
+        <h2>School visits</h2>
+        <p>Distances are measured from Tustin, California.</p>
+        <dl>
+          <div>
+            <dt>Within 12 miles</dt>
+            <dd><strong>$400</strong> for one hour<br><strong>$650</strong> for two hours at the same school on the same day</dd>
+          </div>
+          <div>
+            <dt>12 to 20 miles</dt>
+            <dd><strong>$600</strong></dd>
+          </div>
+          <div>
+            <dt>More than 20 miles</dt>
+            <dd><strong>$750</strong><br>Transportation will be discussed in the contract before scheduling and payment.</dd>
+          </div>
+        </dl>
+        <p>Online talks are also available.</p>
+      </section>
       <form id="visit" data-sent="Your visit request was sent. Kent will reply by email.">
         <div class="field">
           <label for="name">Your name</label>
-          <input type="text" id="name" name="name" required autocomplete="name" aria-describedby="name-error">
+          <input type="text" id="name" name="name" maxlength="100" required autocomplete="name" aria-describedby="name-error">
           <p class="error" id="name-error"></p>
         </div>
         <div class="field">
           <label for="email">Email</label>
-          <input type="email" id="email" name="email" required autocomplete="email" aria-describedby="email-error">
+          <input type="email" id="email" name="email" maxlength="254" required autocomplete="email" aria-describedby="email-error">
           <p class="error" id="email-error"></p>
         </div>
         <div class="field wide">
           <label for="organization">School or organization</label>
-          <input type="text" id="organization" name="organization" required autocomplete="organization" aria-describedby="organization-error">
+          <input type="text" id="organization" name="organization" maxlength="200" required autocomplete="organization" aria-describedby="organization-error">
           <p class="error" id="organization-error"></p>
         </div>
         <div class="field">
@@ -55,16 +75,16 @@
         </div>
         <div class="field wide">
           <label for="place">City, or online</label>
-          <input type="text" id="place" name="place" required aria-describedby="place-error">
+          <input type="text" id="place" name="place" maxlength="200" required aria-describedby="place-error">
           <p class="error" id="place-error"></p>
         </div>
         <div class="field wide">
           <label for="details">What would you like Kent to talk about?</label>
-          <textarea id="details" name="details" required aria-describedby="details-error"></textarea>
+          <textarea id="details" name="details" maxlength="5000" required aria-describedby="details-error"></textarea>
           <p class="error" id="details-error"></p>
         </div>
         <div class="trap" aria-hidden="true"><label>Leave this empty <input name="website" tabindex="-1" autocomplete="off"></label></div>
-        <p class="note wide">All fields are required unless marked optional. Kent uses what you send only to reply. See the <a href="privacy.html">privacy policy</a>.</p>
+        <p class="note wide">All fields are required unless marked optional. Kent uses what you send only to reply. See the <a href="privacy">privacy policy</a>.</p>
         <div class="wide"><button class="button" type="submit">Request a visit</button></div>
         <p class="status wide" role="status"></p>
         <noscript><p class="status wide">This form needs JavaScript turned on.</p></noscript>
@@ -74,9 +94,9 @@
 
   <footer>
     <span>© 2026 Kent Lehnhof</span>
-    <nav aria-label="Policies"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="accessibility.html">Accessibility</a></nav>
+    <nav aria-label="Policies"><a href="privacy">Privacy</a><a href="terms">Terms</a><a href="accessibility">Accessibility</a></nav>
     <a href="https://www.bloomsbury.com/us/understanding-shakespeares-plays-9781350543256/">Buy the book</a>
   </footer>
-  <script src="site.js?v=5cb03ec6"></script>
+  <script src="site.js?v=0320b7fd"></script>
 </body>
 </html>
