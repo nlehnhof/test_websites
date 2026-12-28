@@ -14,8 +14,6 @@ Live at https://kentlehnhof.com, in Kent's Cloudflare account. A push to `main` 
 
 After editing `style.css` or `site.js`, change the `?v=` code after its name in every page so visitors get the new version.
 
-## Before search engines can list it
+## Search engines
 
-1. Get Kent's final photo and his OK on the wording and prices.
-2. Get the publishers' OK for the covers, and larger files if they offer them.
-3. Remove the `noindex` line from every page except `edit.html`.
+Open since December 27, 2026, after Nate confirmed the photo, wording, prices and cover permissions. `edit.html` and `404.html` keep their `noindex` line. New page: add it to `sitemap.xml` and `llms.txt`, and give it its own title, description and canonical link.
