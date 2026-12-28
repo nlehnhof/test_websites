@@ -15,7 +15,7 @@
     "binding": "ASSETS",
     "not_found_handling": "404-page",
     // Pages Kent can edit go through server/editor.js, which adds his changes
-    "run_worker_first": ["/api/*", "/photos/*", "/", "/about", "/library", "/visits", "/contact"]
+    "run_worker_first": ["/api/*", "/photos/*", "/", "/about", "/library", "/visits", "/contact", "/cv"]
   },
   "vars": {
     "TO_EMAIL": "k.lehnhof@gmail.com",

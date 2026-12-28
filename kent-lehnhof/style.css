@@ -40,7 +40,7 @@ a:hover { color: var(--teal); text-decoration-thickness: 2px; }
 .top nav { display: flex; gap: 2rem; font-size: 1.15rem; }
 .top nav a { text-decoration-color: transparent; }
 .top nav a:hover, .top nav a[aria-current] { text-decoration-color: var(--coral); }
-.top nav a:nth-child(3) { margin-left: auto; }
+.top nav a:nth-child(4) { margin-left: auto; }
 
 /* Home */
 /* The book and the quote together fill the first screen: the cover grows or shrinks to fit. */
@@ -93,6 +93,13 @@ details ul { columns: 2; column-gap: 2rem; margin-top: 0.8rem; padding: 0; list-
 .portrait { width: 13rem; aspect-ratio: 1; object-fit: cover; margin: 0 auto 2rem; border-radius: 50%; }
 .prose { max-width: 35rem; margin: 1.75rem auto 0; }
 
+/* CV: each entry has a hanging indent, as in a bibliography */
+.cv h1 { text-align: center; }
+.cv section { margin-top: 3.25rem; }
+.cv h2 { margin-bottom: 1rem; font-size: 1.7rem; }
+.cv [data-items] p { margin: 0; padding-left: 1.75rem; text-indent: -1.75rem; font-size: 1.2rem; line-height: 1.5; overflow-wrap: break-word; }
+.cv [data-items] p + p { margin-top: 0.7rem; }
+
 .policy h2 { margin: 2rem 0 0.5rem; font-size: 1.6rem; }
 
 .fees { max-width: 36rem; margin: 3.25rem auto 0; padding: 2.75rem 0 2.5rem; border: solid var(--line); border-width: 1px 0; }
@@ -136,7 +143,7 @@ footer { width: min(64rem, 100% - 3rem); margin: auto auto 0; padding: 2rem 0 2.
   .top { padding: 1.4rem 1.25rem 1rem; text-align: center; }
   .name { position: static; transform: none; }
   .top nav { justify-content: center; gap: clamp(1.1rem, 6vw, 2rem); margin-top: 0.4rem; }
-  .top nav a:nth-child(3) { margin-left: 0; }
+  .top nav a:nth-child(4) { margin-left: 0; }
   .hero { padding: 1.5rem 1.5rem 3rem; }
   .hero img { height: clamp(18rem, 48vh, 26rem); }
   .quote { padding: 2.5rem 0; }

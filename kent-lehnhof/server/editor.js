@@ -2,9 +2,10 @@
 // Called by worker.js. How it works: HOW-EDITING-WORKS.md
 import { blocks, isLink, photo, rich } from '../render.js';
 
-const PAGES = { '/': 'home', '/about': 'about', '/library': 'library', '/visits': 'visits', '/contact': 'contact' };
+const PAGES = { '/': 'home', '/about': 'about', '/library': 'library', '/visits': 'visits', '/contact': 'contact', '/cv': 'cv' };
 // The lists Kent can add to. Must match data-items and data-kind in the pages.
-const LISTS = { 'home.news': 'text', 'about.honors': 'line', 'about.interviews': 'link', 'visits.prices': 'price' };
+const LISTS = { 'home.news': 'text', 'about.honors': 'line', 'about.interviews': 'link', 'visits.prices': 'price',
+  'cv.positions': 'line', 'cv.books': 'line', 'cv.coverage': 'link', 'cv.collections': 'line', 'cv.articles': 'line', 'cv.reprints': 'line', 'cv.reviews': 'line', 'cv.nonfiction': 'line' };
 const MINUTE = 60e3, DAY = 864e5, SESSION_DAYS = 30;
 
 export const isEditable = path => Object.hasOwn(PAGES, path);

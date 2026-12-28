@@ -2,7 +2,7 @@
 
 Live at https://kentlehnhof.com, in Kent's Cloudflare account. A push to `main` publishes this folder.
 
-- `index.html`, `library.html`, `about.html`, `visits.html`, `contact.html`: the pages
+- `index.html`, `library.html`, `about.html`, `cv.html`, `visits.html`, `contact.html`: the pages
 - `privacy.html`, `terms.html`, `accessibility.html`: policies. Keep them true: update privacy before adding analytics, an embed, a spam check or a new form field
 - `style.css`: colors are at the top
 - `site.js`: form checks

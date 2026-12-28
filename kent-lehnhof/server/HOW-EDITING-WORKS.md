@@ -5,9 +5,9 @@
 ## What Kent can change
 | Can change | Locked |
 |---|---|
-| Headings, text and button wording on Home, Library, About, Visits and Contact | Layout, colors, fonts, menu, footer |
+| Headings, text and button wording on Home, Library, About, CV, Visits and Contact | Layout, colors, fonts, menu, footer |
 | Book covers, his photo, and their descriptions | The forms, and where the "Buy" buttons go |
-| Visit prices, honors, interview links, and news and events (hidden until he adds something) | Policy pages, page titles, the list of plays, adding a new book |
+| Visit prices, honors, interview links, CV entries, and news and events (hidden until he adds something) | Policy pages, page titles, the list of plays, adding a new book |
 
 ## Where things are kept (Kent's Cloudflare account)
 | What | Where |
