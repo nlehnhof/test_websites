@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Edit website | Kent Lehnhof</title>
+<link rel="stylesheet" href="edit.css">
+<script type="module" src="edit.js"></script>
+</head>
+<body>
+<main id="sign-in" hidden>
+  <h1>Edit your website</h1>
+  <form id="ask">
+    <p>Enter your email address and we’ll send you a sign-in code.</p>
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email" autocomplete="email" required>
+    <button class="main">Email me a code</button>
+  </form>
+  <form id="enter" hidden>
+    <p>If that address can edit this website, a code is on its way. It works for 10 minutes. Check your spam folder if you don’t see it.</p>
+    <label for="code">8-digit code</label>
+    <input id="code" name="code" inputmode="numeric" autocomplete="one-time-code" maxlength="11" required>
+    <button class="main">Sign in</button>
+    <button type="button" id="again" class="link">Use a different email or get a new code</button>
+  </form>
+  <p class="note" id="sign-note" role="status"></p>
+</main>
+
+<div id="app" hidden>
+  <header>
+    <label class="hide" for="page">Page to edit</label>
+    <select id="page"><option value="home">Home</option><option value="library">Library</option><option value="about">About</option><option value="visits">Visits</option><option value="contact">Contact</option></select>
+    <div class="tabs"><button id="show-edit" aria-pressed="true">Edit</button><button id="show-look" aria-pressed="false">Preview</button></div>
+    <span class="grow"></span>
+    <button id="undo">Undo</button>
+    <button id="versions">Earlier versions</button>
+    <button id="publish" class="main">Publish</button>
+  </header>
+  <p id="status" role="status"></p>
+  <div class="split">
+    <section aria-label="What you can edit" id="side"><p class="hint tip">Put *stars* around words to make them italic.</p><div id="fields"></div></section>
+    <section id="look" aria-label="Preview"><iframe id="view" title="Preview of the page with your changes"></iframe></section>
+  </div>
+  <footer><a id="live" href="/" target="_blank" rel="noopener">See the live page</a><button id="discard" class="link">Discard my unpublished changes</button><button id="out" class="link">Sign out</button></footer>
+</div>
+
+<dialog id="box"><h2 id="box-title"></h2><div id="box-body"></div><div class="row"><button id="box-no">Cancel</button><button id="box-yes" class="main"></button></div></dialog>
+<noscript>This page needs JavaScript turned on.</noscript>
+</body>
+</html>

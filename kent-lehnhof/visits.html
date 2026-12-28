@@ -10,7 +10,7 @@
   <link rel="canonical" href="https://kentlehnhof.com/visits">
   <meta name="theme-color" content="#f9f3f3">
   <link rel="preload" href="assets/eb-garamond-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=f2ecf431">
+  <link rel="stylesheet" href="style.css?v=cbdcaef3">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -25,27 +25,13 @@
   </header>
 
   <main id="main">
-    <div class="page">
-      <h1>Request a visit</h1>
-      <p class="intro">Invite Kent to speak with your class, library, theater or book group. Your date is booked once he confirms it by email.</p>
-      <section class="fees">
-        <h2>School visits</h2>
-        <p>Distances are measured from Tustin, California.<br>Two-hour fees are for the same school on the same day.</p>
-        <dl>
-          <div>
-            <dt>Within 12 miles</dt>
-            <dd><strong>$400</strong> for one hour<br><strong>$650</strong> for two hours</dd>
-          </div>
-          <div>
-            <dt>12 to 20 miles</dt>
-            <dd><strong>$600</strong> for one hour<br><strong>$1,000</strong> for two hours</dd>
-          </div>
-          <div>
-            <dt>More than 20 miles</dt>
-            <dd><strong>$750</strong> for one hour<br><strong>$1,200</strong> for two hours<br>Transportation will be discussed in the contract before scheduling and payment.</dd>
-          </div>
-        </dl>
-        <p>Online talks are also available.</p>
+    <div class="page" data-group="Visits">
+      <h1 data-edit="visits.title">Request a visit</h1>
+      <p class="intro" data-edit="visits.intro">Invite Kent to speak with your class, library, theater or book group. Your date is booked once he confirms it by email.</p>
+      <section class="fees" data-group="Fees">
+        <h2 data-edit="visits.fees-title">School visits</h2>
+        <dl data-items="visits.prices" data-kind="price"><div><dt>One talk</dt><dd>$500</dd></div><div><dt>Two talks, same school and day</dt><dd>$800</dd></div><div><dt>Full day, up to four talks</dt><dd>$1,400</dd></div><div><dt>Online talk</dt><dd>$250</dd></div></dl>
+        <p data-edit="visits.travel">Travel is included within 20 miles of Tustin, California. Beyond that, mileage is added at the IRS rate and agreed in the contract before scheduling and payment.</p>
       </section>
       <form id="visit" data-sent="Your visit request was sent. Kent will reply by email.">
         <div class="field">
@@ -97,6 +83,6 @@
     <nav aria-label="Policies"><a href="privacy">Privacy</a><a href="terms">Terms</a><a href="accessibility">Accessibility</a></nav>
     <a href="https://www.bloomsbury.com/us/understanding-shakespeares-plays-9781350543256/">Buy the book</a>
   </footer>
-  <script src="site.js?v=0320b7fd"></script>
+  <script src="site.js?v=ee307b71"></script>
 </body>
 </html>

@@ -10,7 +10,7 @@
   <link rel="canonical" href="https://kentlehnhof.com/">
   <meta name="theme-color" content="#f9f3f3">
   <link rel="preload" href="assets/eb-garamond-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=f2ecf431">
+  <link rel="stylesheet" href="style.css?v=cbdcaef3">
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "name": "Kent Lehnhof", "jobTitle": "Professor of English", "worksFor": {"@type": "CollegeOrUniversity", "name": "Chapman University"}, "sameAs": ["https://www.chapman.edu/our-faculty/kent-lehnhof.aspx"]}, {"@type": "Book", "name": "Understanding Shakespeare's Plays: A Candid Companion to all the Drama", "author": {"@type": "Person", "name": "Kent Lehnhof"}, "isbn": "9781350543256", "numberOfPages": 432, "datePublished": "2026-11-12", "publisher": {"@type": "Organization", "name": "The Arden Shakespeare, Bloomsbury"}, "url": "https://www.bloomsbury.com/us/understanding-shakespeares-plays-9781350543256/"}]}</script>
 </head>
 <body>
@@ -26,42 +26,47 @@
   </header>
 
   <main id="main">
-    <section class="hero">
-      <h1>Understanding Shakespeare’s Plays</h1>
-      <p>A candid companion to all the drama</p>
-      <img class="new-cover" src="assets/understanding-shakespeares-plays.jpg" width="793" height="1149" alt="Cover of Understanding Shakespeare's Plays: a colorful street mural of Shakespeare on a brick wall">
-      <a class="button" href="https://www.bloomsbury.com/us/understanding-shakespeares-plays-9781350543256/">Buy the book</a>
+    <section class="hero" data-group="Your book">
+      <h1 data-edit="home.title">Understanding Shakespeare’s Plays</h1>
+      <p data-edit="home.subtitle">A candid companion to all the drama</p>
+      <img class="new-cover" data-photo="home.cover" data-sizes="25rem" src="assets/understanding-shakespeares-plays.jpg" width="793" height="1149" alt="Cover of Understanding Shakespeare's Plays: a colorful street mural of Shakespeare on a brick wall">
+      <a class="button" href="https://www.bloomsbury.com/us/understanding-shakespeares-plays-9781350543256/" data-edit="home.buy">Buy the book</a>
     </section>
 
-    <figure class="quote">
-      <blockquote>“A brilliant book ... from someone who really knows their stuff.”</blockquote>
-      <figcaption>Matthew Nichols, Manchester Grammar School, UK</figcaption>
+    <figure class="quote" data-group="Quote">
+      <blockquote data-edit="home.quote">“A brilliant book ... from someone who really knows their stuff.”</blockquote>
+      <figcaption data-edit="home.quote-by">Matthew Nichols, Manchester Grammar School, UK</figcaption>
     </figure>
 
-    <p class="offer">An introduction to every play, with a candid view of what each does well and where it struggles.</p>
+    <p class="offer" data-group="What the book offers" data-edit="home.offer">An introduction to every play, with a candid view of what each does well and where it struggles.</p>
 
-    <section class="about-kent">
-      <img src="assets/kent-lehnhof.jpg" width="400" height="400" alt="Kent Lehnhof">
+    <section class="news" data-group="News and events" data-blocks="home.news" hidden>
+      <h2 data-edit="home.news-title">News and events</h2>
+      <div data-items="home.news" data-kind="text"></div>
+    </section>
+
+    <section class="about-kent" data-group="About you">
+      <img data-photo="home.portrait" data-sizes="7rem" src="assets/kent-lehnhof.jpg" width="400" height="400" alt="Kent Lehnhof">
       <div>
-        <h2>About Kent</h2>
-        <p>Kent Lehnhof is a Shakespeare scholar and Professor of English at Chapman University, where he has taught since 2004. <a href="about">Read more</a></p>
+        <h2 data-edit="home.about-title">About Kent</h2>
+        <p><span data-edit="home.about">Kent Lehnhof is a Shakespeare scholar and Professor of English at Chapman University, where he has taught since 2004.</span> <a href="about" data-edit="home.about-link">Read more</a></p>
       </div>
     </section>
 
-    <section class="more-books">
-      <h2>More books</h2>
+    <section class="more-books" data-group="More books">
+      <h2 data-edit="home.books-title">More books</h2>
       <a class="covers" href="library" aria-label="See Kent's other books in the library">
-        <img src="assets/voice-and-ethics.jpg" width="779" height="1149" alt="Voice and Ethics in Shakespeare's Late Plays" loading="lazy">
-        <img src="assets/shakespeares-virtuous-theatre.jpg" width="762" height="1149" alt="Shakespeare's Virtuous Theatre" loading="lazy">
-        <img src="assets/of-levinas-and-shakespeare.jpg" width="765" height="1149" alt="Of Levinas and Shakespeare" loading="lazy">
+        <img data-photo="home.book1" data-sizes="10rem" src="assets/voice-and-ethics.jpg" width="779" height="1149" alt="Voice and Ethics in Shakespeare's Late Plays" loading="lazy">
+        <img data-photo="home.book2" data-sizes="10rem" src="assets/shakespeares-virtuous-theatre.jpg" width="762" height="1149" alt="Shakespeare's Virtuous Theatre" loading="lazy">
+        <img data-photo="home.book3" data-sizes="10rem" src="assets/of-levinas-and-shakespeare.jpg" width="765" height="1149" alt="Of Levinas and Shakespeare" loading="lazy">
       </a>
-      <p><a href="library">See the library</a></p>
+      <p><a href="library" data-edit="home.books-link">See the library</a></p>
     </section>
 
-    <section class="visits">
-      <h2>Author visits</h2>
-      <p>Invite Kent to speak with your class, library, theater or book group.</p>
-      <p><a href="visits">Request a visit</a></p>
+    <section class="visits" data-group="Author visits">
+      <h2 data-edit="home.visits-title">Author visits</h2>
+      <p data-edit="home.visits">Invite Kent to speak with your class, library, theater or book group.</p>
+      <p><a href="visits" data-edit="home.visits-link">Request a visit</a></p>
     </section>
   </main>
 

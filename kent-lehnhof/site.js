@@ -1,6 +1,8 @@
-// Where form messages go. Leave empty until the form is connected on Cloudflare.
-// While it is empty, the forms say plainly that nothing was sent.
-const FORM_ENDPOINT = "";
+// Where form messages go: server/worker.js emails them to Kent.
+// If this is empty, the forms say plainly that nothing was sent.
+const FORM_ENDPOINT = "/api/contact";
+
+const failed = "Your message wasn’t sent. Your text is still here, so please try again.";
 
 const problems = {
   valueMissing: "Please fill this in.",
@@ -58,11 +60,16 @@ for (const form of document.querySelectorAll("form")) {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ form: form.id, ...Object.fromEntries(new FormData(form)) }),
       });
-      if (!reply.ok) throw new Error(reply.status);
+      if (!reply.ok) {
+        const { error } = await reply.json().catch(() => ({}));
+        status.textContent = error || failed;
+        button.disabled = false;
+        return;
+      }
       form.reset();
       status.textContent = form.dataset.sent;
     } catch {
-      status.textContent = "Your message wasn’t sent. Your text is still here, so please try again.";
+      status.textContent = failed;
     }
     button.disabled = false;
   });

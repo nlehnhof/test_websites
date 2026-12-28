@@ -1,0 +1,3 @@
+/* Added to a page only while Kent is editing it */
+[data-edit],[data-photo],[data-items]{cursor:pointer!important}
+[data-edit]:hover,[data-photo]:hover,[data-items]:hover{outline:2px dashed #355f75;outline-offset:4px}

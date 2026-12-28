@@ -3,3 +3,5 @@ wrangler.jsonc
 .assetsignore
 .wrangler
 node_modules
+server
+.git
