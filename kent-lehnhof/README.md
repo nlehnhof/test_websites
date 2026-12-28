@@ -17,3 +17,5 @@ After editing `style.css` or `site.js`, change the `?v=` code after its name in 
 ## Search engines
 
 Open since December 27, 2026, after Nate confirmed the photo, wording, prices and cover permissions. `edit.html` and `404.html` keep their `noindex` line. New page: add it to `sitemap.xml` and `llms.txt`, and give it its own title, description and canonical link.
+
+`8ffd7e3135ed96430f614ad3b5817343.txt` is the IndexNow key (Bing and others). It's public on purpose, so keep it.
