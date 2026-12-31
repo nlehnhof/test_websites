@@ -6,10 +6,22 @@
   <title>Kent Lehnhof | Understanding Shakespeare’s Plays</title>
   <meta name="description" content="Kent Lehnhof is a Shakespeare scholar and the author of Understanding Shakespeare's Plays, a candid companion to every play.">
   <link rel="canonical" href="https://kentlehnhof.com/">
+  <meta property="og:type" content="book">
+  <meta property="og:site_name" content="Kent Lehnhof">
+  <meta property="og:title" content="Kent Lehnhof | Understanding Shakespeare’s Plays">
+  <meta property="og:description" content="Kent Lehnhof is a Shakespeare scholar and the author of Understanding Shakespeare's Plays, a candid companion to every play.">
+  <meta property="og:url" content="https://kentlehnhof.com/">
+  <meta property="og:image" content="https://kentlehnhof.com/assets/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Understanding Shakespeare’s Plays, by Kent Lehnhof">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icon.png" sizes="192x192">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <meta name="theme-color" content="#f9f3f3">
   <link rel="preload" href="assets/eb-garamond-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css?v=8b66a728">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "name": "Kent Lehnhof", "jobTitle": "Professor of English", "worksFor": {"@type": "CollegeOrUniversity", "name": "Chapman University"}, "sameAs": ["https://www.chapman.edu/our-faculty/kent-lehnhof.aspx"]}, {"@type": "Book", "name": "Understanding Shakespeare's Plays: A Candid Companion to all the Drama", "author": {"@type": "Person", "name": "Kent Lehnhof"}, "isbn": "9781350543256", "numberOfPages": 432, "datePublished": "2026-11-12", "publisher": {"@type": "Organization", "name": "The Arden Shakespeare, Bloomsbury"}, "url": "https://www.bloomsbury.com/us/understanding-shakespeares-plays-9781350543256/"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://kentlehnhof.com/#site", "name": "Kent Lehnhof", "url": "https://kentlehnhof.com/", "publisher": {"@id": "https://kentlehnhof.com/#kent"}}, {"@type": "Person", "@id": "https://kentlehnhof.com/#kent", "name": "Kent Lehnhof", "url": "https://kentlehnhof.com/", "image": "https://kentlehnhof.com/assets/kent-lehnhof.jpg", "jobTitle": "Professor of English", "worksFor": {"@type": "CollegeOrUniversity", "name": "Chapman University"}, "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Duke University"}, {"@type": "CollegeOrUniversity", "name": "Brigham Young University"}], "sameAs": ["https://www.chapman.edu/our-faculty/kent-lehnhof.aspx", "https://chapman.academia.edu/KentLehnhof", "https://cambridgeblog.org/author-profile/kent-lehnhof", "https://www.instagram.com/kentlehnhof/", "https://www.instagram.com/understandingshakespeare/"]}, {"@type": "Book", "@id": "https://kentlehnhof.com/#understanding-shakespeares-plays", "name": "Understanding Shakespeare's Plays: A Candid Companion to all the Drama", "author": {"@id": "https://kentlehnhof.com/#kent"}, "publisher": {"@type": "Organization", "name": "The Arden Shakespeare, Bloomsbury"}, "inLanguage": "en", "about": {"@type": "Person", "name": "William Shakespeare"}, "image": "https://kentlehnhof.com/assets/understanding-shakespeares-plays.jpg", "url": "https://kentlehnhof.com/library", "sameAs": ["https://www.bloomsbury.com/us/understanding-shakespeares-plays-9781350543256/", "https://www.instagram.com/understandingshakespeare/"], "workExample": [{"@type": "Book", "bookFormat": "https://schema.org/Paperback", "isbn": "9781350543256", "numberOfPages": 432, "datePublished": "2026-11-12", "url": "https://www.bloomsbury.com/us/understanding-shakespeares-plays-9781350543256/"}, {"@type": "Book", "bookFormat": "https://schema.org/Hardcover", "isbn": "9781350543263", "datePublished": "2026-11-12"}, {"@type": "Audiobook", "bookFormat": "https://schema.org/AudiobookFormat", "readBy": {"@type": "Person", "name": "John Chancer"}, "datePublished": "2026-11-26"}]}]}</script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -28,7 +40,7 @@
     <section class="hero" data-group="Your book">
       <h1 data-edit="home.title">Understanding Shakespeare’s Plays</h1>
       <p data-edit="home.subtitle">A candid companion to all the drama</p>
-      <img class="new-cover" data-photo="home.cover" data-sizes="25rem" src="assets/understanding-shakespeares-plays.jpg" width="793" height="1149" alt="Cover of Understanding Shakespeare's Plays: a colorful street mural of Shakespeare on a brick wall">
+      <img class="new-cover" data-photo="home.cover" fetchpriority="high" data-sizes="25rem" src="assets/understanding-shakespeares-plays.webp" width="793" height="1149" alt="Cover of Understanding Shakespeare's Plays: a colorful street mural of Shakespeare on a brick wall">
       <a class="button" href="https://www.bloomsbury.com/us/understanding-shakespeares-plays-9781350543256/" data-edit="home.buy">Buy the book</a>
     </section>
 
@@ -55,9 +67,9 @@
     <section class="more-books" data-group="More books">
       <h2 data-edit="home.books-title">More books</h2>
       <a class="covers" href="library" aria-label="See Kent's other books in the library">
-        <img data-photo="home.book1" data-sizes="10rem" src="assets/voice-and-ethics.jpg" width="779" height="1149" alt="Voice and Ethics in Shakespeare's Late Plays" loading="lazy">
-        <img data-photo="home.book2" data-sizes="10rem" src="assets/shakespeares-virtuous-theatre.jpg" width="762" height="1149" alt="Shakespeare's Virtuous Theatre" loading="lazy">
-        <img data-photo="home.book3" data-sizes="10rem" src="assets/of-levinas-and-shakespeare.jpg" width="765" height="1149" alt="Of Levinas and Shakespeare" loading="lazy">
+        <img data-photo="home.book1" data-sizes="10rem" src="assets/voice-and-ethics.webp" width="779" height="1149" alt="Voice and Ethics in Shakespeare's Late Plays" loading="lazy">
+        <img data-photo="home.book2" data-sizes="10rem" src="assets/shakespeares-virtuous-theatre.webp" width="762" height="1149" alt="Shakespeare's Virtuous Theatre" loading="lazy">
+        <img data-photo="home.book3" data-sizes="10rem" src="assets/of-levinas-and-shakespeare.webp" width="765" height="1149" alt="Of Levinas and Shakespeare" loading="lazy">
       </a>
       <p><a href="library" data-edit="home.books-link">See the library</a></p>
     </section>
@@ -71,7 +83,7 @@
 
   <footer>
     <span>© 2026 Kent Lehnhof</span>
-    <nav aria-label="Policies"><a href="privacy">Privacy</a><a href="terms">Terms</a><a href="accessibility">Accessibility</a></nav>
+    <nav aria-label="Policies"><a href="https://www.instagram.com/understandingshakespeare/">Instagram</a><a href="privacy">Privacy</a><a href="terms">Terms</a><a href="accessibility">Accessibility</a></nav>
     <a href="https://www.bloomsbury.com/us/understanding-shakespeares-plays-9781350543256/">Buy the book</a>
   </footer>
 </body>

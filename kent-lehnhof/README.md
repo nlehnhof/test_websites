@@ -19,3 +19,5 @@ After editing `style.css` or `site.js`, change the `?v=` code after its name in 
 Open since December 27, 2026, after Nate confirmed the photo, wording, prices and cover permissions. `edit.html` and `404.html` keep their `noindex` line. New page: add it to `sitemap.xml` and `llms.txt`, and give it its own title, description and canonical link.
 
 `8ffd7e3135ed96430f614ad3b5817343.txt` is the IndexNow key (Bing and others). It's public on purpose, so keep it.
+
+Share picture: `assets/share.jpg` (1200 x 630). Book and author details for search engines sit in the `application/ld+json` block of each page. Keep them matching what the page says. Instagram: @kentlehnhof and @understandingshakespeare, linked in every footer and on Contact.
