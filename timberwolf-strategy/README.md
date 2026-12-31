@@ -2,12 +2,14 @@
 
 Test site: https://nlehnhof.github.io/test_websites/timberwolf-strategy/
 
-- `index.html`, `services.html`, `privacy.html`, `404.html`: the pages
+- `index.html`, `services.html`, `about.html`, `privacy.html`, `404.html`: the pages
 - `style.css`: colors are at the top
-- `site.js`: the calculator and the free check form. Settings are at the top
+- `site.js`: the plan cards, the calculator, and the free check form. Settings are at the top
 - `assets/`: logo, share picture, fonts and font licenses
 
-The header and footer repeat on every page, so change them in all four.
+The header and footer repeat on every page, so change them in all five.
+
+The "Schedule a call" link is in the plans section of `index.html`.
 
 ## Turn on the contact form
 

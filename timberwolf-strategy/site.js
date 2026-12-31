@@ -21,6 +21,19 @@ if (calc) {
   update();
 }
 
+// Plan cards: the button names the chosen plan.
+const plans = document.getElementById('plans');
+if (plans) {
+  const book = document.getElementById('book');
+  const choose = () => {
+    const plan = plans.elements.plan.value;
+    book.textContent = `Schedule a call about ${plan}`;
+  };
+  plans.addEventListener('change', choose);
+  plans.addEventListener('submit', event => event.preventDefault());
+  choose();
+}
+
 const form = document.getElementById('check-form');
 if (form) {
   const status = document.getElementById('status');
