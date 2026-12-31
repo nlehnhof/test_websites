@@ -89,6 +89,7 @@ section{padding:clamp(56px,7vw,92px) 0}
 .form{background:#fff;color:var(--ink);border-radius:3px;padding:32px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .form label{display:block;font-weight:700;margin-bottom:6px}
 .form input,.form select{width:100%;font:inherit;padding:13px 14px;border:1.5px solid #6d7f79;border-radius:3px;background:#fff;color:var(--ink)}
+.form .agree{font-size:1rem;margin:0}
 .form .full{grid-column:1/-1}.form .note{font-size:1rem;color:var(--soft);margin:0}.dark .form a{color:var(--spruce)}.form .note a{white-space:nowrap}
 .hp{position:absolute;left:-9999px}
 .err{color:#a3210f;font-size:1rem;display:block;margin-top:4px}[aria-invalid=true]{border-color:#a3210f}
