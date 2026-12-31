@@ -2,7 +2,7 @@
 
 Live at https://kentlehnhof.com, in Kent's Cloudflare account. A push to `main` publishes this folder.
 
-- `index.html`, `library.html`, `about.html`, `cv.html`, `visits.html`, `contact.html`: the pages
+- `index.html`, `library.html`, `about.html`, `cv.html`, `understanding-shakespeares-plays.html` (the book), `teachers.html`, `visits.html`, `contact.html`: the pages
 - `privacy.html`, `terms.html`, `accessibility.html`: policies. Keep them true: update privacy before adding analytics, an embed, a spam check or a new form field
 - `style.css`: colors are at the top
 - `site.js`: form checks
@@ -21,3 +21,5 @@ Open since December 27, 2026, after Nate confirmed the photo, wording, prices an
 `8ffd7e3135ed96430f614ad3b5817343.txt` is the IndexNow key (Bing and others). It's public on purpose, so keep it.
 
 Share picture: `assets/share.jpg` (1200 x 630). Book and author details for search engines sit in the `application/ld+json` block of each page. Keep them matching what the page says. Instagram: @kentlehnhof and @understandingshakespeare, linked in every footer and on Contact.
+
+Teacher sign-ups: the form on `teachers.html` emails each one to Kent (`server/worker.js`). Nothing is stored on the site and no list tool is connected yet. Connecting one means updating `privacy.html` first.

@@ -3,7 +3,7 @@
 import {blocks,photo,plain,readBlocks,rich} from './render.js';
 
 const $=s=>document.querySelector(s), make=(tag,props={},...kids)=>{const e=Object.assign(document.createElement(tag),props);e.append(...kids);return e};
-const PATHS={home:'/',about:'/about',library:'/library',visits:'/visits',contact:'/contact',cv:'/cv'};
+const PATHS={home:'/',about:'/about',library:'/library',visits:'/visits',contact:'/contact',cv:'/cv',book:'/understanding-shakespeares-plays',teachers:'/teachers'};
 const KINDS={
   price:{a:'What it is',b:'Price',add:'Add a price'},
   line:{a:'Text',add:'Add a line',longA:true},

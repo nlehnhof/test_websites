@@ -1,5 +1,5 @@
 // Runs the parts of the site that need a server:
-//   /api/contact   emails the Visits and Contact forms to Kent
+//   /api/contact   emails the Visits, Contact and Teachers forms to Kent
 //   /edit          Kent's editing page (server/editor.js), and the pages he has changed
 // Everything else is served straight from this folder.
 // Settings are in wrangler.jsonc. There are no passwords or keys.
@@ -7,6 +7,7 @@ import { editor, isEditable, showPage, showPhoto } from './editor.js';
 
 const FORMS = {
   contact: { name: [100, true], email: [254, true], message: [5000, true] },
+  teachers: { name: [100, true], email: [254, true], school: [200, false] },
   visit: { name: [100, true], email: [254, true], organization: [200, true], date: [10, true], group: [6, false], place: [200, true], details: [5000, true] },
 };
 const LONG = ['message', 'details'];
@@ -46,17 +47,17 @@ async function form(request, env) {
   if (f.date && (!/^\d{4}-\d\d-\d\d$/.test(f.date) || isNaN(new Date(f.date)))) return reply(400, 'Please check the date.');
   if (await tooMany(request, env, 'form')) return reply(429, 'That was a lot of messages at once. Please wait a minute and try again.');
 
-  const visit = data.form === 'visit';
+  const visit = data.form === 'visit', teacher = data.form === 'teachers';
   try {
     await env.EMAIL.send({
       to: env.TO_EMAIL,
       from: { email: env.FROM_EMAIL, name: 'Kent Lehnhof website' },
       replyTo: f.email,
-      subject: visit ? `Visit request: ${f.organization}, ${f.date}` : `Message from ${f.name}`,
+      subject: visit ? `Visit request: ${f.organization}, ${f.date}` : teacher ? `Teacher sign-up: ${f.name}` : `Message from ${f.name}`,
       text: [
         `Name: ${f.name}`, `Email: ${f.email}`,
         ...(visit ? [`School or organization: ${f.organization}`, `Preferred date: ${longDate(f.date)}`, `Group size: ${f.group || '(Not given)'}`, `City, or online: ${f.place}`, '', 'What they would like Kent to talk about:'] : []),
-        ...(visit ? [f.details] : ['', f.message]),
+        ...(visit ? [f.details] : teacher ? [`School: ${f.school || '(Not given)'}`, '', 'They signed up on the Teachers page to hear from you now and then about teaching Shakespeare, talks and school visits.'] : ['', f.message]),
         '', 'Reply to this email to answer them directly.',
       ].join('\n'),
     });
