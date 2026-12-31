@@ -1,4 +1,4 @@
-# Timberwolf Strategy website
+# Timber Wolf Strategy website
 
 Test site: https://nlehnhof.github.io/test_websites/timberwolf-strategy/
 
